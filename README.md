@@ -46,9 +46,6 @@ npm install
    - Obtenir une clé API dans les paramètres de votre compte
    - Remplacer la clé API existante par votre clé API dans `.env`
 
-```bash
-cp .env.example .env
-```
 
 4. **Lancer l'application**
 ```bash
@@ -101,21 +98,4 @@ npm run preview
 npm run lint
 ```
 
-## 🌟 Fonctionnalités bonus implémentées
 
-- ✅ Système de chargement (loader) lors des appels API
-- ✅ Message "Aucun film trouvé" pour les recherches vides
-- ✅ Gestion complète des erreurs réseau
-- ✅ Design responsive optimisé
-- ✅ Composants réutilisables et modulaires
-
-## 📝 Notes techniques
-
-- **Pagination** : Limitée à 10 films par page côté client
-- **Images** : Gestion des images manquantes avec placeholders
-- **Erreurs** : Gestion robuste des erreurs API et réseau
-- **Performance** : Optimisation des appels API et du rendu
-
-## 📄 Licence
-
-Ce projet est sous licence MIT.
